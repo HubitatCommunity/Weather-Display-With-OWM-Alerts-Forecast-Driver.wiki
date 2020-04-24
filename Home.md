@@ -2,7 +2,7 @@
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/release-weather-display-with-owm-nws-alerts-forecast-driver/38557)
 
-This driver is a morph of the [Weather-Display with DarkSky.net Weather Driver](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver) to use [OpenWeatherMap.org](https://OpenWeatherMap.org) and the [National Weather Service](https://weather.gov) (only for weather alerts).  This driver is intended to pull weather data from [OpenWeatherMap.org](https://OpenWeatherMap.org). You will need your [OpenWeatherMap.org](https://OpenWeatherMap.org) API key to use the data from that site.  There is no API key required for the [National Weather Service](https://weather.gov).
+This driver is a morph of the [Weather-Display with DarkSky.net Forecast Driver](https://github.com/HubitatCommunity/Weather-Display-With-DarkSky.net-Forecast-Driver) to use [OpenWeatherMap.org](https://OpenWeatherMap.org) and the [National Weather Service](https://weather.gov) (only for weather alerts).  This driver is intended to pull weather data from [OpenWeatherMap.org](https://OpenWeatherMap.org). You will need your [OpenWeatherMap.org](https://OpenWeatherMap.org) API key to use the data from that site.  There is no API key required for the [National Weather Service](https://weather.gov).
 
 This inital alpha release just attempts to recreate the same data as the previous driver it was created from. There are differences. Some of those are listed here:
 
