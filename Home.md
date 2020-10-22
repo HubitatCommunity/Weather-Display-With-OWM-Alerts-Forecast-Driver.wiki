@@ -1,4 +1,4 @@
-# Welcome to the Weather-Display-With-OWM-NWS-Alerts-Forecast-Driver wiki!
+# Welcome to the Weather-Display-With-OWM-Alerts-Forecast-Driver wiki!
 Copyright 2020 @Matthew (Scottma61)
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/release-weather-display-with-owm-nws-alerts-forecast-driver/38557)
